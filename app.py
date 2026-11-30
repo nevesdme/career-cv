@@ -50,7 +50,7 @@ with text_col:
     # Draft, to be rewritten
     st.write(
         "I spent 7 years at the biggest cable manufacturer in Portugal, planning "
-        "production lines and factories. In 2021 I moved to the Netherlands, "
+        "production lines and factories. In 2022 I moved to the Netherlands, "
         "where I helped start the data team at a real estate developer and "
         "did the technical data work: databases, Python ETL, Tableau "
         "dashboards and other tools around them."
@@ -86,7 +86,7 @@ st.caption(
     "Instead of putting my experience, skills and education "
     "directly into a webpage, I turned them into SQL tables "
     "hosted on Azure. Python pulls the data, and Streamlit "
-    "puts it all together. Most likely unnecessary but, what the hell."
+    "puts it all together. Is it necessary? No. Is it more fun? Definitely."
 )
 
 st.graphviz_chart("""
