@@ -23,7 +23,7 @@ def page_style():
 
 
 def back_button(key):
-    if st.button("← Back to CV", type="primary", key=key):
+    if st.button("← Back to main page", type="primary", key=key):
         st.session_state["scroll_to_tabs"] = True
         st.switch_page("app.py")
 

@@ -81,7 +81,7 @@ with photo_col:
 
 st.divider()
 
-st.markdown("**A CV with a backend.**")
+st.markdown("**A portfolio with a backend.**")
 st.caption(
     "Instead of putting my experience, skills and education "
     "directly into a webpage, I turned them into SQL tables "

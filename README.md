@@ -31,7 +31,7 @@ Static site:
 Streamlit app:
 
 - `app.py`: the main page (intro, database diagram, experience, skills and education)
-- `components.py`: shared parts, like the header and the "Back to CV" button
+- `components.py`: shared parts, like the header and the "Back to main page" button
 - `pages/`: one page per project, with its own text and pictures
 
 ## Running it locally
